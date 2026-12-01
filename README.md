@@ -14,7 +14,6 @@ I’m a full stack developer & graphic designer based in Oslo, focused on crafti
 ⋆ 🔭 Outside of coding, I'm a graphic designer. I love creating book cover designs, and anything artistic.
 
 ### Tech arsenal
-
 #### Programming languages
 <p align="left">
   <img src="https://skillicons.dev/icons?i=js,ts,cs,py,java,html,css&perline=7" alt="JavaScript, TypeScript, C sharp, Python, Java, HTML, and CSS" />
