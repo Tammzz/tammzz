@@ -17,7 +17,7 @@ I’m a full stack developer & graphic designer based in Oslo, focused on crafti
 
 #### Programming languages
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=js,ts,cs,py,java,html,css&perline=9" alt="JavaScript, TypeScript, C sharp, Python, Java, HTML, and CSS" />
+  <img src="https://skillicons.dev/icons?i=js,ts,cs,py,java,html,css&perline=7" alt="JavaScript, TypeScript, C sharp, Python, Java, HTML, and CSS" />
 </p>
 
 #### Libraries & Frameworks
@@ -27,7 +27,7 @@ I’m a full stack developer & graphic designer based in Oslo, focused on crafti
 
 #### Tools and platforms
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=git,github,spring,vite,mysql,sqlite,mongodb,vercel,supabase,wordpress,docker,ps,ai,figma&perline=9" alt="Git, GitHub, Spring, Vite, MySQL, SQLite, MongoDB, Vercel, Supabase, WordPress, Docker, Photoshop, Illustrator and Figma" />
+  <img src="https://skillicons.dev/icons?i=git,github,spring,vite,mysql,sqlite,mongodb,vercel,supabase,wordpress,docker,ps,ai,figma&perline=7" alt="Git, GitHub, Spring, Vite, MySQL, SQLite, MongoDB, Vercel, Supabase, WordPress, Docker, Photoshop, Illustrator and Figma" />
 </p>
 
 ### GitHub at a glance
