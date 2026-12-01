@@ -8,9 +8,9 @@
 ☕︎.<br/>
 I’m a full stack developer & graphic designer based in Oslo, focused on crafting modern, minimal interfaces that feel polished without becoming overcomplicated.
 
-⋆ 💻 I work with **Java, C#, Python, .NET, NodeJS, React** <br/>.
-⋆ 🌱 I'm currently learning about **Tauri, Rust, AI and machine learning**<br/>.
-⋆ 💼 I currently work as a junior developer/student assistant at OsloMet<br/>.
+⋆ 💻 I work with **Java, C#, Python, .NET, NodeJS, React**.<br/>
+⋆ 🌱 I'm currently learning about **Tauri, Rust, AI and machine learning**.<br/>
+⋆ 💼 I currently work as a junior developer/student assistant at OsloMet.<br/>
 ⋆ 🔭 Outside of coding, I'm a graphic designer. I love creating book cover designs, and anything artistic.
 
 ### Tech arsenal
